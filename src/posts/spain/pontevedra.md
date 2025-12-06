@@ -30,10 +30,12 @@ known for its waterfront horreos.
   src="https://images.blimeo.dev/spain/IMG_7599_00.jpeg"
   caption="Cultural patrimony."
 />
+
 <Image
   src="https://images.blimeo.dev/spain/IMG_7601_00.jpeg"
   caption="Gross-smelling tidal flats."
 />
+
 <Image src="https://images.blimeo.dev/spain/IMG_7602_00.jpeg" />
 
 The town is one of a million fishing villages located along the estuarine inlets of western Galicia. It apparently receives a substantial number of domestic tourists, especially during the summer, but hardly any international tourists as far as I could tell - only one restaurant in town had its menu posted in English. Galicia in general seems to quite absent from international tourists' radar despite having all the ingredients for tourism: culture, infrastructure, food. In fact, not a single pilgrim I talked to mentioned visiting other cities in the region, but plenty intended on checking out Portugal.

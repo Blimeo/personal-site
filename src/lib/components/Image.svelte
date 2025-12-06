@@ -4,16 +4,19 @@
     export let src;
     export let caption = "";
     export let width = 1200;
-    export let height = 800;
 </script>
 
-<figure class="flex h-screen flex-col items-center">
+<figure
+    class="flex w-full flex-col items-center mx-auto justify-center"
+    style="max-width: {width}px"
+>
     <UnpicImage
-        src={src}
+        {src}
         layout="constrained"
-        width={width}
+        {width}
+        breakpoints={[600, 900, 1200]}
         fallback="wsrv"
-        class="max-h-[90vh] !w-auto mx-auto"
+        class="max-h-[90dvh] !w-auto !max-w-full mx-auto"
         alt={caption || "Image"}
     />
 
