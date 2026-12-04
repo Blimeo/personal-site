@@ -10,10 +10,12 @@
 	<meta name="description" content="Matthew Ye's blog" />
 </svelte:head>
 
-<div class="px-2 sm:px-4 py-2.5">
-	<h1 class="text-2xl font-bold mb-2">posts tagged: #{page.params.category}</h1>
-	<div class="mb-2">
-		<a href="/blog" class="text-sky-400 text-xs hover:underline">(remove tag filter)</a>
+<div class="px-2 sm:px-4 py-4">
+	<div class="flex items-baseline justify-between gap-4 pb-3 mb-4 border-b border-gray-200/80">
+		<h1 class="text-xl font-semibold tracking-tight text-gray-900">
+			#{page.params.category}
+		</h1>
+		<a href="/blog" class="text-sky-500 text-xs hover:underline">(all posts)</a>
 	</div>
 	<PostList posts={data.posts} />
 </div>

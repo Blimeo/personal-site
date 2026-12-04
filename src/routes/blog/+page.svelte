@@ -12,10 +12,10 @@
 	<meta name="description" content="Matthew Ye's blog" />
 </svelte:head>
 
-<div class="px-2 sm:px-4 py-2.5">
+<div class="px-2 sm:px-4 py-4">
 	<button
 		onclick={() => (showMap = !showMap)}
-		class="text-sm text-gray-500 hover:text-gray-800 underline mb-4 cursor-pointer focus:outline-none"
+		class="text-xs text-gray-500 hover:text-gray-800 hover:underline mb-4 cursor-pointer focus:outline-none"
 	>
 		({showMap ? 'close' : 'open'} map)
 	</button>

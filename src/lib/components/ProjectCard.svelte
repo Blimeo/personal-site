@@ -9,13 +9,19 @@
 	let { title, url, description, built_with }: Props = $props();
 </script>
 
-<div
-	class="bg-white text-gray-500 rounded-lg border border-gray-200 shadow-sm flex flex-col p-2 sm:p-5"
->
-	<p>
-		<a class="text-sky-400 hover:underline" target="_blank" href={url}>{title}</a>: {description}
+<li class="py-3.5 first:pt-1.5 -mx-2 px-2 rounded transition-colors hover:bg-gray-100/80">
+	<a
+		class="text-sm font-medium text-gray-800 hover:text-sky-500 transition-colors"
+		target="_blank"
+		rel="noopener noreferrer"
+		href={url}
+	>
+		{title} <span class="text-gray-400 font-normal">&nearr;</span>
+	</a>
+	<p class="mt-1 text-sm text-gray-600 leading-relaxed">
+		{description}
 	</p>
-	<p class="text-xs mt-2">
+	<p class="mt-1.5 text-xs text-gray-400">
 		Built with: {built_with}
 	</p>
-</div>
+</li>

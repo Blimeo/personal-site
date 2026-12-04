@@ -32,7 +32,7 @@
 		loading={priority ? 'eager' : 'lazy'}
 		fetchpriority={priority ? 'high' : undefined}
 		decoding="async"
-		class="max-h-[90dvh] w-auto max-w-full mx-auto"
+		class="max-h-[90dvh] w-auto max-w-full mx-auto rounded-md ring-1 ring-black/10 shadow-sm"
 		alt={caption || 'Image'}
 	/>
 

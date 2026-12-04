@@ -42,34 +42,44 @@
 </svelte:head>
 
 <div
-	class="flex flex-col px-2 sm:px-4 py-2.5 items-center md:flex-row md:justify-between md:gap-x-16"
+	class="flex flex-col px-2 sm:px-4 py-6 gap-8 md:flex-row md:items-center md:justify-between md:gap-x-16"
 >
-	<div>
-		<p class="mt-6 mb-6 md:leading-8 sm:leading-6">
+	<div class="min-w-0">
+		<p class="text-gray-700 leading-relaxed">
 			Hi, I'm Matthew. I like programming, languages, music, travel, and literature. But here's
 			what you probably want to know about me:
 		</p>
-		<ul class="list-disc list-inside space-y-1">
+
+		<ul class="mt-4 list-disc list-inside space-y-1 text-gray-700">
 			<li>I graduated from UC Berkeley in 2022</li>
 			<li>I worked at YouTube in the Bay Area from 2023 to 2025</li>
 			<li>I've been working on authorization infrastructure at Google in NYC since 2025.</li>
 		</ul>
 
-		<br />
-		You can find my resume
-		<a
-			class="text-cyan-400 hover:underline"
-			target="_blank"
-			href="https://drive.google.com/file/d/1txXqH0SRE6Xnr1kEOC1TpZPLZs1jmJgR/view?usp=sharing"
-			>here</a
-		>.
-		<div class="mt-3 flex gap-1">
+		<p class="mt-4 text-sm text-gray-600">
+			You can find my resume
+			<a
+				class="text-sky-500 hover:underline"
+				target="_blank"
+				rel="noopener noreferrer"
+				href="https://drive.google.com/file/d/1txXqH0SRE6Xnr1kEOC1TpZPLZs1jmJgR/view?usp=sharing"
+				>here</a
+			>.
+		</p>
+
+		<div class="mt-4 flex items-center gap-2">
 			{#each socialLinks as { label, href, color, path }}
-				<a target="_blank" {href} aria-label={label}>
+				<a
+					target="_blank"
+					rel="noopener noreferrer"
+					{href}
+					aria-label={label}
+					class="transition-opacity hover:opacity-80"
+				>
 					<svg
 						viewBox="0 0 64 64"
-						width="36"
-						height="36"
+						width="34"
+						height="34"
 						class="rounded-full"
 						fill-rule="evenodd"
 					>
@@ -77,14 +87,14 @@
 					</svg>
 				</a>
 			{/each}
-			<a target="_blank" href="https://rateyourmusic.com/~blimeo" aria-label="Rate Your Music">
-				<svg
-					viewBox="0 0 143 143"
-					width="36"
-					height="36"
-					class="rounded-full"
-					fill="none"
-				>
+			<a
+				target="_blank"
+				rel="noopener noreferrer"
+				href="https://rateyourmusic.com/~blimeo"
+				aria-label="Rate Your Music"
+				class="transition-opacity hover:opacity-80"
+			>
+				<svg viewBox="0 0 143 143" width="34" height="34" class="rounded-full" fill="none">
 					<path
 						d="M142.174 71.4106C142.174 110.669 110.433 142.411 71.1738 142.411C31.915 142.411 0.173828 110.669 0.173828 71.4106C0.173828 32.1518 31.915 0.410645 71.1738 0.410645C110.433 0.410645 142.174 32.3606 142.174 71.4106Z"
 						fill="#E6E4E5"
@@ -128,6 +138,11 @@
 		</div>
 	</div>
 	<div class="shrink-0">
-		<img class="w-72 h-48" src="/capybara.webp" alt="Capybara avatar" loading="lazy" />
+		<img
+			class="w-72 h-48 object-cover rounded-md ring-1 ring-black/10 shadow-sm"
+			src="/capybara.webp"
+			alt="Capybara avatar"
+			loading="lazy"
+		/>
 	</div>
 </div>

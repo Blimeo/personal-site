@@ -14,9 +14,9 @@ long: 130.5571
 
 _Time of visit: Feb 2023_
 
-After flying to Tokyo and finding it had nothing to offer me but a snowstorm and a week-long cold spell, I booked a flight to the southernmost prefecture on the Japanese mainland: Kagoshima. The name translates to something like "island of the fawn," but there were no deer to greet me.
+Not having any particular plan, I flew into Tokyo and instantly regretted my decision as a cold spell settled over eastern Japan and refused to budge. After clicking around Google Maps in my hostel, I booked a flight to the capital of the southernmost prefecture on the Japanese mainland: Kagoshima. The name translates to something like "island of the fawn", which may as well have described my childlike joy at stepping off the tarmac into balmy 55 degree weather.
 
-<Image src="https://images.blimeo.dev/japan/IMG_1403.jpeg" caption="It's my first time seeing stone colonnades like these outside of Europe."/>
+<Image src="https://images.blimeo.dev/japan/IMG_1403.jpeg" caption="A bit surprising to see an Italian-style arcade/stone colonnades."/>
 
 Kagoshima is a moderately large seaside city with a population of about 580,000 people, roughly the size of Baltimore. Half the city was leveled by American fighter jets during WWII so now the city center looks like any other Japanese city center dominated by concrete blocks in various low-saturation shades.
 
@@ -33,8 +33,12 @@ Along with Grey Christmases, Kagoshima residents also endure long, hot summers a
 <Image src="https://images.blimeo.dev/japan/IMG_1428.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1430.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1431.jpeg" />
-<Image src="https://images.blimeo.dev/japan/IMG_1436.jpeg" />
-<Image src="https://images.blimeo.dev/japan/IMG_1437.jpeg" />
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+    <div><Image src="https://images.blimeo.dev/japan/IMG_1436.jpeg" width={450} /></div>
+    <div><Image src="https://images.blimeo.dev/japan/IMG_1437.jpeg" width={450}/></div>
+</div>
+
 <Image src="https://images.blimeo.dev/japan/IMG_1438.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1442.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1444.jpeg" />

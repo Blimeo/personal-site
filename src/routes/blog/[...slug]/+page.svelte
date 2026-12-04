@@ -20,46 +20,60 @@
 	<meta property="og:title" content={data.meta.title} />
 </svelte:head>
 
-<div class="px-2 sm:px-4 py-2.5">
+<div class="px-2 sm:px-4 py-4">
 	<article>
-		<hgroup>
-			<h1 class="text-2xl font-bold">{data.meta.title}</h1>
-			<p class="text-gray-500 text-sm py-1">{formatDate(data.meta.date)}</p>
-		</hgroup>
+		<header class="pb-4 border-b border-gray-200/80">
+			<h1 class="text-2xl font-semibold tracking-tight text-gray-900">
+				{data.meta.title}
+			</h1>
 
-		<div class="flex flex-wrap">
-			{#each data.meta.categories as category}
-				<a href={'/blog/category/' + category}>
-					<span class="rounded-full bg-gray-200 text-gray-500 text-sm px-2 py-1 mx-1"
-						>&num;{category}</span
-					>
-				</a>
-			{/each}
-		</div>
+			<div
+				class="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-xs text-gray-400"
+			>
+				<div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+					<time datetime={data.meta.date} class="tabular-nums">
+						{formatDate(data.meta.date)}
+					</time>
+					{#if data.meta.categories?.length}
+						<span aria-hidden="true" class="text-gray-300">&middot;</span>
+						<div class="flex flex-wrap gap-1.5">
+							{#each data.meta.categories as category}
+								<a
+									href={'/blog/category/' + category}
+									class="rounded-full bg-gray-200/70 hover:bg-gray-200 text-gray-500 hover:text-gray-700 px-2 py-0.5 transition-colors"
+								>
+									&num;{category}
+								</a>
+							{/each}
+						</div>
+					{/if}
+				</div>
 
-		<div class="flex items-center gap-3 mt-1">
-			<a href="/blog" class="text-sky-400 text-xs hover:underline">(back to posts)</a>
-			{#if coords}
-				<button
-					onclick={() => (showMap = !showMap)}
-					class="text-gray-500 hover:text-gray-800 text-xs hover:underline cursor-pointer focus:outline-none"
-				>
-					({showMap ? 'hide map' : 'see on map'})
-				</button>
-			{/if}
-		</div>
-
-		{#if showMap && coords}
-			<div transition:slide={{ duration: 300 }} class="h-56 sm:h-72 w-full mt-3">
-				<TravelMap
-					posts={[{ title: data.meta.title, lat: coords.lat, long: coords.long }]}
-					center={[coords.long, coords.lat]}
-					zoom={6}
-				/>
+				<div class="flex items-center gap-3">
+					<a href="/blog" class="text-sky-500 hover:underline">(back to posts)</a>
+					{#if coords}
+						<button
+							onclick={() => (showMap = !showMap)}
+							class="text-gray-500 hover:text-gray-800 hover:underline cursor-pointer focus:outline-none"
+						>
+							({showMap ? 'hide map' : 'see on map'})
+						</button>
+					{/if}
+				</div>
 			</div>
-		{/if}
 
-		<div class="prose mt-4 max-w-none">
+			{#if showMap && coords}
+				<div transition:slide={{ duration: 300 }} class="h-56 sm:h-72 w-full mt-4">
+					<TravelMap
+						posts={[{ title: data.meta.title, lat: coords.lat, long: coords.long }]}
+						center={[coords.long, coords.lat]}
+						zoom={6}
+					/>
+				</div>
+			{/if}
+		</header>
+
+		<div class="prose mt-5 max-w-none">
 			<data.content />
 		</div>
 	</article>

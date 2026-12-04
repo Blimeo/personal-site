@@ -32,8 +32,10 @@
 	<meta name="description" content="Matthew Ye's projects" />
 </svelte:head>
 
-<div class="grid grid-cols-1 gap-2 px-2 sm:px-4 py-2.5">
-	{#each projects as project}
-		<ProjectCard {...project} />
-	{/each}
+<div class="px-2 sm:px-4 py-4">
+	<ul class="divide-y divide-gray-200/70">
+		{#each projects as project}
+			<ProjectCard {...project} />
+		{/each}
+	</ul>
 </div>
