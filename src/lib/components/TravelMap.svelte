@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount, onDestroy } from 'svelte';
+	import { fade } from 'svelte/transition';
 	import 'maplibre-gl/dist/maplibre-gl.css';
 	import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 	import type { Map, Marker } from 'maplibre-gl';
@@ -22,8 +23,9 @@
 	let mapElement: HTMLDivElement;
 	let map: Map | undefined;
 	let maplibregl: typeof import('maplibre-gl') | undefined;
-	let markers: Marker[] = [];
+	let markers: { marker: Marker; el: HTMLDivElement; post: MapMarker }[] = [];
 	let resizeObserver: ResizeObserver | undefined;
+	let activePost: MapMarker | null = $state(null);
 
 	onMount(async () => {
 		const mgl = await import('maplibre-gl');
@@ -35,10 +37,14 @@
 			style: 'https://tiles.openfreemap.org/styles/liberty',
 			center,
 			zoom,
-			attributionControl: { compact: true }
+			attributionControl: false
 		});
 
 		map.addControl(new mgl.NavigationControl({ showCompass: false }), 'bottom-right');
+		map.on('click', () => {
+			activePost = null;
+		});
+
 		updateMarkers();
 
 		resizeObserver = new ResizeObserver(() => map?.resize());
@@ -57,8 +63,14 @@
 		}
 	});
 
+	$effect(() => {
+		for (const item of markers) {
+			item.el.classList.toggle('is-active', item.post === activePost);
+		}
+	});
+
 	function clearMarkers() {
-		for (const m of markers) m.remove();
+		for (const item of markers) item.marker.remove();
 		markers = [];
 	}
 
@@ -71,21 +83,8 @@
 		for (const post of posts) {
 			if (post.lat == null || post.long == null) continue;
 
-			const popupHtml = post.slug
-				? `<div class="popup-content"><strong>${post.title}</strong><br/><span class="click-hint">Click to read post</span></div>`
-				: `<div class="popup-content"><strong>${post.title}</strong></div>`;
-
-			const popup = new mgl.Popup({
-				offset: 12,
-				closeButton: false,
-				closeOnClick: false
-			})
-				.setLngLat([post.long, post.lat])
-				.setHTML(popupHtml);
-
 			const el = document.createElement('div');
 			el.className = 'travel-pin';
-			if (!post.slug) el.style.cursor = 'default';
 			const dot = document.createElement('span');
 			dot.className = 'travel-pin-dot';
 			el.appendChild(dot);
@@ -94,27 +93,70 @@
 				.setLngLat([post.long, post.lat])
 				.addTo(currentMap);
 
-			el.addEventListener('mouseenter', () => popup.addTo(currentMap));
-			el.addEventListener('mouseleave', () => popup.remove());
-			if (post.slug) {
-				el.addEventListener('click', () => window.open('/blog/' + post.slug, '_blank'));
-			}
+			let lastPointerType = 'mouse';
+			el.addEventListener('pointerdown', (e) => {
+				lastPointerType = e.pointerType;
+			});
+			el.addEventListener('mouseenter', () => {
+				activePost = post;
+			});
+			el.addEventListener('click', (e) => {
+				e.stopPropagation();
+				activePost = post;
+				if (lastPointerType === 'mouse' && post.slug) {
+					window.open('/blog/' + post.slug, '_blank');
+				}
+			});
 
-			markers.push(marker);
+			markers.push({ marker, el, post });
 		}
 	}
 </script>
 
-<div class="map-container" bind:this={mapElement}></div>
+<div class="map-wrapper">
+	<div class="map-container" bind:this={mapElement}></div>
+
+	{#if activePost}
+		<div
+			transition:fade={{ duration: 120 }}
+			class="absolute bottom-3 left-3 z-10 max-w-[calc(100%-4.5rem)]"
+		>
+			{#if activePost.slug}
+				<a
+					href={'/blog/' + activePost.slug}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex max-w-full items-center gap-2 rounded-full bg-white/90 backdrop-blur-sm border border-gray-200/80 shadow-sm px-3.5 py-1.5 text-xs hover:border-gray-300 transition-colors"
+				>
+					<span class="font-medium text-gray-800 truncate">{activePost.title}</span>
+					<span class="text-gray-300" aria-hidden="true">&middot;</span>
+					<span class="text-sky-500 font-medium whitespace-nowrap">Read post &rarr;</span>
+				</a>
+			{:else}
+				<div
+					class="inline-flex max-w-full items-center rounded-full bg-white/90 backdrop-blur-sm border border-gray-200/80 shadow-sm px-3.5 py-1.5 text-xs"
+				>
+					<span class="font-medium text-gray-800 truncate">{activePost.title}</span>
+				</div>
+			{/if}
+		</div>
+	{/if}
+</div>
 
 <style>
-	.map-container {
+	.map-wrapper {
+		position: relative;
 		width: 100%;
 		height: 100%;
 		background: #f8f9fa;
 		border-radius: 8px;
 		overflow: hidden;
 		z-index: 1;
+	}
+
+	.map-container {
+		width: 100%;
+		height: 100%;
 	}
 
 	:global(.travel-pin) {
@@ -126,7 +168,8 @@
 		cursor: pointer;
 	}
 
-	:global(.travel-pin:hover) {
+	:global(.travel-pin:hover),
+	:global(.travel-pin.is-active) {
 		z-index: 10;
 	}
 
@@ -140,20 +183,9 @@
 		transition: transform 0.15s ease, background-color 0.15s ease;
 	}
 
-	:global(.travel-pin:hover .travel-pin-dot) {
+	:global(.travel-pin:hover .travel-pin-dot),
+	:global(.travel-pin.is-active .travel-pin-dot) {
 		transform: scale(1.35);
 		background: #0369a1;
-	}
-
-	:global(.maplibregl-popup-content) {
-		border-radius: 4px;
-		padding: 12px;
-		font-family: sans-serif;
-		text-align: center;
-	}
-
-	:global(.click-hint) {
-		font-size: 0.8em;
-		color: #666;
 	}
 </style>

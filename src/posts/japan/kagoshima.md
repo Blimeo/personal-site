@@ -14,11 +14,11 @@ long: 130.5571
 
 _Time of visit: Feb 2023_
 
-I flew into Tokyo and instantly regretted my decision as a cold spell settled over eastern Japan and refused to budge. Two nights later, I stepped on a plane to Kagoshima, capital of the southernmost prefecture on the Japanese mainland. It was pouring rain and I startled the hostel owner upon bursting into the hostel soaking wet. She seemed more startled by the fact that she had a guest than by my appearance and prepared me a cup of tea. Thrilled to meet a foreigner who knew Japanese and was unencumbered by Japanese social niceties, she taught me some rude phrases in the local dialect. The "hostel" was really nothing more than a large, Showa-era one-bedroom apartment. After the owner left at 9pm every night, I would shiver alone in one of six futons as drafts passed through the room. No other guests checked in for the three nights I was there. 
+I flew into Tokyo just as a cold, high-pressure air mass settled over eastern Japan and refused to budge. Two nights later, I stepped on a plane to Kagoshima, capital of the southernmost prefecture on the Japanese mainland, where it was pouring rain and chilly but at least not freezing like Tokyo. I startled the hostel owner by bursting through the entrance soaking wet right before check-in ended. She seemed more startled by the fact that she had a guest than by my appearance and prepared me a cup of tea. Thrilled to meet a foreigner who knew Japanese and was unencumbered by Japanese social niceties, she taught me some polite and impolite phrases in the local dialect. The "hostel" was really nothing more than a large, Showa-era one-bedroom apartment. After the owner left at 9pm every night, I would shiver alone in one of eight futons as drafts passed through the room. No other guests checked in for the three nights I was there. 
 
 <Image src="https://images.blimeo.dev/japan/IMG_1403.jpeg" caption="A bit surprising to see an Italian-style arcade/stone colonnades."/>
 
-Kagoshima is a moderately large seaside city with a population of about 580,000 people, roughly the size of Baltimore. Half the city was leveled by American fighter jets during WWII so now the city center looks like any other Japanese city center dominated by concrete blocks in various low-saturation shades.
+Kagoshima is a moderately large seaside city with a population of about 580,000 people, roughly the size of Baltimore. Half the city was leveled by American B-29 bombers during WWII so now the city center looks like any other Japanese city, consisting mostly of concrete blocks in various low-saturation shades.
 
 <Image src="https://images.blimeo.dev/japan/IMG_1414.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1423.jpeg" />
