@@ -1,6 +1,6 @@
 # personal-site
 
-Personal site and blog built with SvelteKit, Tailwind CSS, mdsvex, and Leaflet.
+Personal site and blog built with SvelteKit, Tailwind CSS, mdsvex, and MapLibre GL.
 
 ```sh
 bun install

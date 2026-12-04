@@ -1,16 +1,6 @@
 {
 	"name": "personal-site",
-	"private": true,
 	"version": "0.0.1",
-	"type": "module",
-	"scripts": {
-		"dev": "vite dev",
-		"build": "vite build",
-		"preview": "vite preview",
-		"prepare": "svelte-kit sync || echo ''",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
-	},
 	"devDependencies": {
 		"@sveltejs/adapter-auto": "^6.1.1",
 		"@sveltejs/kit": "^2.70.4",
@@ -25,8 +15,17 @@
 		"typescript": "^5.9.3",
 		"vite": "^7.3.8"
 	},
+	"private": true,
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"type": "module",
 	"dependencies": {
-		"@unpic/svelte": "^1.0.1",
-		"leaflet": "^1.9.4"
+		"maplibre-gl": "^6.20.0"
 	}
 }
