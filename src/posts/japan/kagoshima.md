@@ -14,7 +14,7 @@ long: 130.5571
 
 _Time of visit: Feb 2023_
 
-Not having any particular plan, I flew into Tokyo and instantly regretted my decision as a cold spell settled over eastern Japan and refused to budge. After clicking around Google Maps in my hostel, I booked a flight to the capital of the southernmost prefecture on the Japanese mainland: Kagoshima. The name translates to something like "island of the fawn", which may as well have described my childlike joy at stepping off the tarmac into balmy 55 degree weather.
+I flew into Tokyo and instantly regretted my decision as a cold spell settled over eastern Japan and refused to budge. Two nights later, I stepped on a plane to Kagoshima, capital of the southernmost prefecture on the Japanese mainland. It was pouring rain and I startled the hostel owner upon bursting into the hostel soaking wet. She seemed more startled by the fact that she had a guest than by my appearance and prepared me a cup of tea. Thrilled to meet a foreigner who knew Japanese and was unencumbered by Japanese social niceties, she taught me some rude phrases in the local dialect. The "hostel" was really nothing more than a large, Showa-era one-bedroom apartment. After the owner left at 9pm every night, I would shiver alone in one of six futons as drafts passed through the room. No other guests checked in for the three nights I was there. 
 
 <Image src="https://images.blimeo.dev/japan/IMG_1403.jpeg" caption="A bit surprising to see an Italian-style arcade/stone colonnades."/>
 
@@ -53,7 +53,7 @@ No trip to Kagoshima would be complete without a visit to Sakurajima. A ferry ac
 <Image src="https://images.blimeo.dev/japan/IMG_1486.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1489.jpeg" />
 
-Cycling around the island, one can observe buildings in various states of disrepair. In 2023, there's no reason to live next to an active volcano any more unless you're collecting tourists' money, and there aren't all that many tourists in any case.
+Cycling around the island, one can observe buildings in various states of disrepair. In 2023, there's no reason to live next to an active volcano any more unless you're collecting tourists' money, and there's only so much tourist money to go around. In that case, better to move across the bay and have a view than be the view.
 
 <Image src="https://images.blimeo.dev/japan/IMG_1456.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1490.jpeg" caption="This hot spring resort opened in 1935 and finally closed in 2012."/>

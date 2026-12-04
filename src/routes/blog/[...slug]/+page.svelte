@@ -25,17 +25,23 @@
 	<title>{data.meta.title}</title>
 	<meta property="og:type" content="article" />
 	<meta property="og:title" content={data.meta.title} />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+	<link
+		rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..600;1,400..600&display=swap"
+	/>
 </svelte:head>
 
-<div class="px-2 sm:px-4 py-4">
+<div class="px-2 sm:px-4 py-6">
 	<article>
-		<header class="pb-4 border-b border-gray-200/80">
-			<h1 class="text-2xl font-semibold tracking-tight text-gray-900">
+		<header class="mx-auto max-w-[65ch] pb-5 border-b border-gray-200/80">
+			<h1 class="article-title text-3xl sm:text-4xl font-medium tracking-tight text-gray-900">
 				{data.meta.title}
 			</h1>
 
 			<div
-				class="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-xs text-gray-400"
+				class="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-xs text-gray-400"
 			>
 				<div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
 					<time datetime={data.meta.date} class="tabular-nums">
@@ -80,7 +86,7 @@
 			{/if}
 		</header>
 
-		<div class="prose mt-5 max-w-none">
+		<div class="prose article-prose mt-6 max-w-none">
 			<data.content />
 		</div>
 	</article>
@@ -110,3 +116,54 @@
 		</svg>
 	</button>
 {/if}
+
+<style>
+	.article-title,
+	.article-prose {
+		font-family: 'Lora', Georgia, 'Times New Roman', serif;
+	}
+
+	.article-prose {
+		font-size: 1rem;
+		line-height: 1.75;
+		color: #1f2937;
+	}
+
+	.article-prose > :global(*) {
+		max-width: 65ch;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.article-prose > :global(figure),
+	.article-prose > :global(.grid),
+	.article-prose > :global(p:has(> img:only-child)) {
+		max-width: 100%;
+	}
+
+	.article-prose :global(h2),
+	.article-prose :global(h3),
+	.article-prose :global(h4) {
+		font-family: 'Lora', Georgia, 'Times New Roman', serif;
+		font-weight: 500;
+		letter-spacing: -0.01em;
+	}
+
+	.article-prose :global(a) {
+		color: #111827;
+		text-decoration: underline;
+		text-decoration-color: #cbd5e1;
+		text-underline-offset: 3px;
+		transition: color 0.15s ease, text-decoration-color 0.15s ease;
+	}
+
+	.article-prose :global(a:hover) {
+		color: #0284c7;
+		text-decoration-color: #0ea5e9;
+	}
+
+	.article-prose :global(figcaption) {
+		font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+			sans-serif;
+	}
+</style>
