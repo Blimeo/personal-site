@@ -44,7 +44,7 @@ Despite everything looking old, public spaces and streets are well-maintained an
 <Image src="https://images.blimeo.dev/taiwan/IMG_1922.jpeg" />
 <Image src="https://images.blimeo.dev/taiwan/IMG_0121.jpeg" />
 
-The three square miles of Xinyi District (信义区) is home to all the glass-and-steel hallmarks of modernity: Prada stores, PwC offices, and Western-style bars and clubs. It lends Taipei its skyline as well as the title of a "modern metropolis." Attitudes towards the neighborhood among locals I met range from disdain - "it stinks of money" - to admiration - "did you know Jay Chou (pop star) lives there?"
+The three square miles of Xinyi District (信义区) is home to all the glass-and-steel hallmarks of modernity: Prada stores, McKinsey offices, and Western-style bars and clubs. It lends Taipei its skyline as well as the title of a "modern metropolis." Attitudes towards the neighborhood among locals I met range from disdain - "it stinks of money" - to admiration - "did you know Jay Chou (pop star) lives there?"
 
 <Image src="https://images.blimeo.dev/taiwan/IMG_0460.jpeg" />
 <Image src="https://images.blimeo.dev/taiwan/IMG_0153.jpeg" />

@@ -70,10 +70,12 @@ I arrived at Volubilis at the same time as two busloads of Moroccan schoolchildr
 <Image src="https://images.blimeo.dev/morocco/IMG_9750.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9753.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9755.jpeg" />
+
 On my last day in Meknes, I visited a wonderful music museum where I discovered the existence of [Moroccan
 drum and bass](https://www.youtube.com/watch?v=pml6URcGdn8). The only other visitors were some Moroccan
 girls taking Instagram pictures inside the beautifully restored building. I guess you gotta make do with
-what you have when your city doesn't have <a href="https://goo.gl/maps/RU5sKF9ALshGBR8Y9">The Color Factory</a>or a <a href="https://goo.gl/maps/jhtNT14rsjbJugYbA">teamLAB exhibit</a>.
+what you have when your city doesn't have <a href="https://goo.gl/maps/RU5sKF9ALshGBR8Y9">The Color Factory</a> or a <a href="https://goo.gl/maps/jhtNT14rsjbJugYbA">teamLAB exhibit</a>.
+
 <Image src="https://images.blimeo.dev/morocco/IMG_9773.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9779.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9783.jpeg" />
@@ -81,15 +83,13 @@ what you have when your city doesn't have <a href="https://goo.gl/maps/RU5sKF9AL
   src="https://images.blimeo.dev/morocco/IMG_9790.jpeg"
   caption="It's called kiwano and it tastes awful. Cucumber seeds with the astringence of unripe banana and none of the sweetness."
 />
-In the evening, I walked about 2 kilometers from the old city, where all the tourists stay, to the
-new city, where most actual residents of Meknes live. I'd never received so many stares in my life,
-but it was worth it to get a $1 sandwich from a shop I'm almost certain no foreigner had ever
-stepped foot in.
+In the evening, I walked about 2 kilometers to the
+new city, where most actual residents of Meknes live. I purchased a $1 sandwich while being stared at by every single person in the shop and in the neighborhood.
+
 <Image src="https://images.blimeo.dev/morocco/IMG_9791.jpeg" />
 <Image
   src="https://images.blimeo.dev/morocco/IMG_9795.jpeg"
   caption="Olives, egg, and tomato sauce."
 />
-This series of posts on Morocco has been terribly shallow. I decided after this trip that I won't visit
-any place where I don't speak the language or the locals don't speak English - it makes it very difficult
-to understand a place beyond the surface level.{' '}
+
+Although I think my Morocco experience was marred by touts and scammers, I would return, after having mastered conversational French, to visit smaller, quieter cities close to nature and free of opportunists. The country has so much to offer - it just needs to treat its guests better.

@@ -14,7 +14,7 @@ long: -8.7207
 
 _Time of Visit: October 14-15, 2022_
 
-The Camino conditioned me into a linear "might-as-well-go-since-it's-right-there" style of travel. Even though I was no longer walking from city to city, it seemed like a shame to bypass a place as bolded as Vigo was on Google Maps, so I took a 30-minute train ride from Pontevedra to the strikingly modern Vigo Urzaíz station. The station building feels Japanese with its five floors of bustling retail, and the hilly terrain creates an interesting arrangement where floor five is level with the ground on the south exit and the ground floor is level with the ground on the north exit.
+The Camino conditioned me into a linear "might-as-well-go-since-it's-right-there" style of travel. Even though I was no longer walking from city to city, it seemed like a shame to bypass a place as bolded as Vigo was on Google Maps, so I took a 30-minute train ride from Pontevedra to the strikingly modern Vigo Urzaíz station. The station building feels vaguely Asian with its five floors of bustling retail, and the hilly terrain creates an interesting arrangement where floor five is level with the ground on the south exit and the ground floor is level with the ground on the north exit.
 
 <Image
   src="https://images.blimeo.dev/spain/IMG_7694_00.jpeg"
@@ -120,7 +120,7 @@ After breakfast, I began the long walk to the bus station on the edge of town.
 />
 I was lucky enough to be one of the last people to experience the dilapidated old bus station: it was
 officially retired on the <a href="https://www.farodevigo.es/gran-vigo/2022/12/17/vigo-estrena-nueva-estacion-autobus-80049266.html">day I write this article</a>,
-replaced by a new station by Vigo Urzaiz. The station was dark, damp, and completely devoid of employees.
+replaced by a new station near the train station. The station was dark, damp, and completely devoid of employees.
 <Image src="https://images.blimeo.dev/spain/IMG_7810_00.jpeg" />
 I went outside to wander around the working-class, utilitarian concrete hives that were constructed during
 the Franco administration to solve mass housing shortages- fascist commieblocks, if you will. I personally

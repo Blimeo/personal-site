@@ -30,7 +30,7 @@ The agreement was broken at the bus terminal, where a throng of pilgrims crowded
 <Image src="https://images.blimeo.dev/camino/IMG_6710_00.jpeg" />
 <Image src="https://images.blimeo.dev/camino/IMG_6711_00.jpeg" />
 
-The sun, now well over the horizon, illuminated the desolate village and wheat fields that surrounded me. Prodded from behind by the warm light of dawn, I set off in pursuit of the long trail of bobbing backpacks before me.
+The sun, now well over the horizon, illuminated the desolate village and wheat fields. Prodded forward by the lukewarm light, I set off in pursuit of the long trail of bobbing backpacks before me.
 
 <Image src="https://images.blimeo.dev/camino/IMG_6712_00.jpeg" />
 <Image src="https://images.blimeo.dev/camino/IMG_6714_00.jpeg" />

@@ -12,9 +12,9 @@ long: -118.208216
   import Image from "$lib/components/Image.svelte";
 </script>
 
-Growing up in New Jersey, weather served as a convenient shield for introverts during the winter. _Oh, but the rain is forecast to become sleet later...and I couldn't drive back in those conditions..._ Even better, there's no guilt or FOMO, because everyone else is using the same excuse. It's not like others are enjoying themselves.
+Growing up in New Jersey, weather served as a convenient shield for introverts during the winter. _Oh, but the rain is forecast to become sleet later...and I couldn't drive back in those conditions..._ Even better, there's no guilt or FOMO, because everyone else is using the same excuse.
 
-That excuse is null and void here in coastal California, where weather is an abstraction located somewhere behind the eternally blue skies. The easiest way to learn how naturally lazy (or active) you are is to move here. And although I probably belong to the former camp, I couldn't spend my Fourth of July weekend languishing at home, so I spent a day visiting the hipster neighborhoods of northeast LA.
+That excuse is null and void here in coastal California, where weather is an abstraction that theoretically exists somewhere behind the perpetually blue skies. The easiest way to learn how naturally lazy (or active) you are is to move here. And although I probably belong to the former camp, I couldn't spend my Fourth of July weekend languishing at home, so I spent a day visiting the hipster neighborhoods of northeast LA.
 
 <Image
   src="https://images.blimeo.dev/nela/IMG_5812_00.jpeg"

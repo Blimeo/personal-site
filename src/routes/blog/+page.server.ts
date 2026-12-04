@@ -1,7 +1,5 @@
-import type { Post } from '$lib/types'
+import { getPosts } from '$lib/server/posts';
 
-export async function load({ fetch }) {
-	const response = await fetch('/api/posts')
-	const posts: Post[] = await response.json()
-	return { posts }
+export function load() {
+	return { posts: getPosts() };
 }

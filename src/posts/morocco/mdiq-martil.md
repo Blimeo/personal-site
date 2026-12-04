@@ -36,7 +36,7 @@ were open.
 <Image src="https://images.blimeo.dev/morocco/IMG_9191.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9192.jpeg" />
 I hadn't brought a swimsuit or anything, so there wasn't a whole lot to do other than walk along the
-beach and sit on shaded cafe terraces. So I did just that.
+beach and sit on shaded cafe terraces.
 <Image src="https://images.blimeo.dev/morocco/IMG_9194.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9197.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9198.jpeg" />
@@ -49,17 +49,18 @@ looked sad that day, but I'm sure business would have been thriving on a warm su
   src="https://images.blimeo.dev/morocco/IMG_9214.jpeg"
   caption="A beautiful pedestrian overpass."
 />
+
 One block removed from the main promenade of M'diq was a restaurant street. When I stepped in to have
-a look, the owners of the few open restaurants simultaneously turned and fixed their eyes on me like
-I was the second coming of Mohammed. *Très délicieux, my friend! Bon poisson! What you want?* One particularly
-eager owner took me by the hand and proudly led me to an overcrowded, dirty tank of fish. *All fresh!*
+a look, the owners of the few open restaurants standing around outside simultaneously turned and fixed their eyes on me like
+I was the second coming of Mohammed. *Délicieux, my friend! Bon poisson! What you want?* One particularly
+eager owner took me by the hand and proudly led me to an overcrowded, dirty tank of fish. *Très frais!*
 I told him I would think about it and walked back to the grand taxi stand so I could go to Martil.
+
 <Image src="https://images.blimeo.dev/morocco/IMG_9216.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9217.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9218.jpeg" />
 <Image
   src="https://images.blimeo.dev/morocco/IMG_9222.jpeg"
-  caption="Yeah, it's just another language, but..."
 />
 I went to a beachfront restaurant in Martil that was surprisingly expensive by Moroccan standards -
 about $13 for a plate of fish and avocado juice - but it's hard to complain when your sit-down meal

@@ -131,11 +131,11 @@ own backyard, and accuse you of being greedy and conniving.
   caption="Coppersmiths' corner of the medina."
 />
 
-This doesn't excuse annoying behavior like following tourists around begging for money, but I can understand why these young men feel entitled to do so. Crime is not an option, either: the Moroccan security apparatus is primarily designed to suppress Islamic extremism and protect tourist revenue, so courts throw the book at those who brazenly rob tourists. When proper jobs are in short supply, this, I suppose, is the next best thing.
+This doesn't excuse annoying behavior like following tourists around begging for money, but I can understand why these young men feel entitled to do so. The Moroccan security apparatus also is primarily designed to suppress Islamic extremism and protect tourist revenue, and the state shows no mercy towards actual criminals. So when proper jobs are in short supply, this, I suppose, is the next best thing. 
 
 <Image src="https://images.blimeo.dev/morocco/IMG_9641.jpeg" />
 <Image src="https://images.blimeo.dev/morocco/IMG_9644.jpeg" />
-I would still recommend everyone visit Fes, just not alone, and preferably with multiple large men.
+All that being said, the experience left a bad taste in my mouth, and I wouldn't return to the city. But I would still recommend everyone visit Fes once, just not alone, and preferably with multiple large men.
 <Image
   src="https://images.blimeo.dev/morocco/IMG_9648.jpeg"
   caption="If you're gonna read through all these signs to find your hotel, you might as well just wander the medina..."

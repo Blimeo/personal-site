@@ -104,17 +104,18 @@ many sweets for breakfast so I decided to walk the 25 flights of stairs or so.
 />
 
 <Image src="https://images.blimeo.dev/portugal/IMG_7900_00.jpeg" />
-Humans are quite incredible. We can ignore the physical world around us, going against a million years
-of evolution, and, in a moment of pious delirium, see things like [crying stone statues of the Virgin
-Mary](https://en.wikipedia.org/wiki/Weeping_statue). And then, when we sober up, we don't think to ourselves,
-"well, that was stupid of me" - instead, we remake the world in our vision.
+
+Occasionally, in moments of pious delirium, devout Catholics will go against millions of years
+of evolution and override their sense of sight, claiming to see [crying stone statues of the Virgin
+Mary](https://en.wikipedia.org/wiki/Weeping_statue). Then, when accused of bullshitting, they remake the world in their vision.
+
 <Image src="https://images.blimeo.dev/portugal/IMG_7903_00.jpeg" />
 <Image src="https://images.blimeo.dev/portugal/IMG_7904_00.jpeg" />
 <Image src="https://images.blimeo.dev/portugal/IMG_7906_00.jpeg" />
 <Image src="https://images.blimeo.dev/portugal/IMG_7915_00.jpeg" />
 
 The hill around the monastery has been converted into a park, complete with an artificial lake,
-kayak rentals, and barbecue pits. Locals grilled meat and paddled around in spite of the relentless
+kayak rentals, and barbecue pits. Locals grilled meat and paddled around in spite of a persistent
 drizzle.
 
 <Image src="https://images.blimeo.dev/portugal/IMG_7916_00.jpeg" />
