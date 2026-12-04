@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount, onDestroy } from 'svelte';
 	import 'maplibre-gl/dist/maplibre-gl.css';
+	import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 	import type { Map, Marker } from 'maplibre-gl';
 	import type { Post } from '$lib/types';
 
@@ -20,6 +21,7 @@
 
 	onMount(async () => {
 		const mgl = await import('maplibre-gl');
+		mgl.setWorkerUrl(workerUrl);
 		maplibregl = mgl;
 
 		map = new mgl.Map({
