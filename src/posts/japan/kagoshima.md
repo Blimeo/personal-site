@@ -31,26 +31,32 @@ Along with Grey Christmases, Kagoshima residents also endure long, hot summers a
 
 <Image src="https://images.blimeo.dev/japan/IMG_1425.jpeg"/>
 <Image src="https://images.blimeo.dev/japan/IMG_1428.jpeg" />
-<Image src="https://images.blimeo.dev/japan/IMG_1430.jpeg" />
-<Image src="https://images.blimeo.dev/japan/IMG_1431.jpeg" />
+<Image src="https://images.blimeo.dev/japan/IMG_1430.jpeg" caption="The closest thing I've seen to a prefab Shinto shrine."/>
+<Image src="https://images.blimeo.dev/japan/IMG_1431.jpeg" caption="A single-use mixed-use building full of hostess clubs, if you're a Tokyo 4 but a Kagoshima 9."/>
 
 <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
     <div><Image src="https://images.blimeo.dev/japan/IMG_1436.jpeg" width={450} /></div>
     <div><Image src="https://images.blimeo.dev/japan/IMG_1437.jpeg" width={450}/></div>
 </div>
 
-<Image src="https://images.blimeo.dev/japan/IMG_1438.jpeg" />
+No trip to Kagoshima would be complete without a visit to Sakurajima. A ferry across the bay to the volcano is just 250 yen, and it's easy to circumnavigate on a rental bike.
+
+
 <Image src="https://images.blimeo.dev/japan/IMG_1442.jpeg" />
-<Image src="https://images.blimeo.dev/japan/IMG_1444.jpeg" />
+<Image src="https://images.blimeo.dev/japan/IMG_1438.jpeg" caption="The ferry interior feels like a cross between a suburban American doctor's waiting room and town hall."/>
+<Image src="https://images.blimeo.dev/japan/IMG_1444.jpeg" caption="Sakurajima daikon-ginger candy for sale on the ferry." />
 <Image src="https://images.blimeo.dev/japan/IMG_1452.jpeg" />
-<Image src="https://images.blimeo.dev/japan/IMG_1456.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1473.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1474.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1479.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1480.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1486.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1489.jpeg" />
-<Image src="https://images.blimeo.dev/japan/IMG_1490.jpeg" />
+
+Cycling around the island, one can observe buildings in various states of disrepair. In 2023, there's no reason to live next to an active volcano any more unless you're collecting tourists' money, and there aren't all that many tourists in any case.
+
+<Image src="https://images.blimeo.dev/japan/IMG_1456.jpeg" />
+<Image src="https://images.blimeo.dev/japan/IMG_1490.jpeg" caption="This hot spring resort opened in 1935 and finally closed in 2012."/>
 <Image src="https://images.blimeo.dev/japan/IMG_1498.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1501.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1510.jpeg" />

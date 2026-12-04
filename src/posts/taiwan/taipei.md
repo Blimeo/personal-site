@@ -18,7 +18,7 @@ Taiwan, in English-language tourism campaigns, markets itself as the "Heart of A
 
 Where the statement really applies, I think, is to the people. Taiwanese culture feels "spiritually feminine" - an affinity for cuteness, decorum, and indirectness, no doubt taken from Japan, percolates through society from top to bottom. 
 
-From an outsider's perspective, the Taiwanese Mandarin accent is soft and reserved; the prevalence of sentence-final "[softening particles](https://www.youtube.com/watch?v=jOx_NG5hnDo)" (啦, 耶, 喔) and [deretroflexion](https://en.wikipedia.org/wiki/Taiwanese_Mandarin#:~:text=The%20retroflex%20sounds%20zh%2D%20%5B%CA%88%CD%A1%CA%82%5D%2C%20ch%2D%20%5B%CA%88%CD%A1%CA%82%CA%B0%5D%2C%20and%20sh%2D%20%5B%CA%82%5D%20merge%20into%20the%20alveolar%20consonants%20(z%2D%20%5Bt%CD%A1s%5D%2C%20c%2D%20%5Bt%CD%A1s%CA%B0%5D%2C%20s%2D%20%5Bs%5D%2C%20respectively).) (e.g. "ch" (ʈʂʰ) -> "ts" (tsʰ)) have led mainland Chinese to describe it as 嗲 (cutesy), making the women the objects of fetishization and the men objects of emasculation. Conversations are more polite and indirect, with requests unfailingly preempted by a 不好意思 (excuse me) or 麻烦你 (may I trouble you to...) - expressions less heard in the mainland.
+It begins with language. The Taiwanese Mandarin accent is soft and reserved; the prevalence of sentence-final "[softening particles](https://www.youtube.com/watch?v=jOx_NG5hnDo)" (啦, 耶, 喔) and [deretroflexion](https://en.wikipedia.org/wiki/Taiwanese_Mandarin#:~:text=The%20retroflex%20sounds%20zh%2D%20%5B%CA%88%CD%A1%CA%82%5D%2C%20ch%2D%20%5B%CA%88%CD%A1%CA%82%CA%B0%5D%2C%20and%20sh%2D%20%5B%CA%82%5D%20merge%20into%20the%20alveolar%20consonants%20(z%2D%20%5Bt%CD%A1s%5D%2C%20c%2D%20%5Bt%CD%A1s%CA%B0%5D%2C%20s%2D%20%5Bs%5D%2C%20respectively).) (i.e. "ch" -> "ts") give it a reputation throughout the Sinosphere as 嗲 (cutesy), making the women the objects of fetishization and the men objects of emasculation. Strangers are unfailingly polite, sprinkling in the all-purpose apology 不好意思 as liberally as their former colonizers do *sumimasen*, often when there is nothing in particular to apologize for. In contrast, this phrase is seldom heard on the mainland because strangers rarely feel they have anything to apologize for, whether it be cutting in line or striking up a conversation with you.
 
 Walking around the streets of Taipei, both Japanese and indigenous species of large-eyed cartoon mascots are ubiquitous. They are used not only to lure couples into arcades but also featured in subway signage, political campaigns, and on trash cans.
 
@@ -26,9 +26,9 @@ Walking around the streets of Taipei, both Japanese and indigenous species of la
 
 <Image src="https://images.blimeo.dev/taiwan/IMG_0526.jpeg" caption="Cats, as the most 'moe' animal, are universally beloved." width={600}/>
     
-But thinking of Taiwan as "Chinese-speaking Japan" sells it short. Taiwanese people defy the Japanese blueprint with their open-mindedness and friendliness, never having adopted the rigidity of their former colonizers.
+But thinking of Taiwan as "Chinese-speaking Japan," while true in many ways, sells it short. Taiwanese people defy the Japanese blueprint with their open-mindedness and friendliness, never quite having adopted the rigidity of their former colonizers.
 
-The subway and bus system house leisurely conversation, a comfortable middle ground between the strained pindrop silence of Tokyo and the anything-goes chaos of New York. Above ground, a the din of motorcycle and moped engines gives the city a somewhat Southeast Asian feel, but a lack of honking maintains overall impression of civility. 
+The subway and bus system house leisurely conversation and civil riders, a comfortable middle ground between the strained pindrop silence of Tokyo and the laissez-faire culture of New York that gives rise to Bluetooth speaker-blasting vermin. Above ground, the din of motorcycle and moped engines gives the city a somewhat Southeast Asian feel, albeit with less honking and more traffic lights.
 
 <Image src="https://images.blimeo.dev/taiwan/IMG_0164.jpeg" />
 
@@ -44,7 +44,7 @@ Despite everything looking old, public spaces and streets are well-maintained an
 <Image src="https://images.blimeo.dev/taiwan/IMG_1922.jpeg" />
 <Image src="https://images.blimeo.dev/taiwan/IMG_0121.jpeg" />
 
-The three square miles of Xinyi District (信义区) is home to all the glass-and-steel hallmarks of modernity: Prada stores, McKinsey offices, and Western-style bars and clubs. It lends Taipei its skyline as well as the title of a "modern metropolis." Attitudes towards the neighborhood among locals I met range from disdain - "it stinks of money" - to admiration - "did you know Jay Chou (pop star) lives there?"
+The three square miles of Xinyi District (信义区) is home to all the glass-and-steel hallmarks of modernity: Prada stores, McKinsey offices, and Western-style bars and clubs. It lends Taipei its skyline as well as the title of a "modern metropolis." Attitudes towards the neighborhood among locals I met range from disdain - "it stinks of money" - to admiration - "Jay Chou (pop star) lives there. That's why it's my dream to live there, too."
 
 <Image src="https://images.blimeo.dev/taiwan/IMG_0460.jpeg" />
 <Image src="https://images.blimeo.dev/taiwan/IMG_0153.jpeg" />
@@ -70,7 +70,7 @@ After a 50-year period of Japanese colonization and the Kuomintang defeat in the
 
 <Image src="https://images.blimeo.dev/taiwan/IMG_0596.jpeg" caption="The gardens of Fort Santo Domingo in the northern Tamsui District, built by Spaniards and passed through Dutch, Japanese, and Chinese hands."/>
 
-Taipei is a wonderful, developed, peaceful city with friendly people, vibrant street life, and a comfortable mix of Western amenities and Chinese sensibilities. It's a truly special place and I can only hope that the powers that be hope to keep it that way.
+Taipei is a wonderful, developed, peaceful city with friendly people, vibrant street life, and a comfortable mix of Western amenities and Chinese sensibilities. It's a truly special place and I can only hope that the powers that be keep it that way.
 
 <Image src="https://images.blimeo.dev/taiwan/IMG_1895.jpeg" />
 <Image src="https://images.blimeo.dev/taiwan/IMG_1902.jpeg" />

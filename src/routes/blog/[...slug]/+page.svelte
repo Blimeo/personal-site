@@ -1,10 +1,11 @@
 <script lang="ts">
-	import { slide } from 'svelte/transition';
+	import { fade, slide } from 'svelte/transition';
 	import { formatDate } from '$lib/utils';
 	import TravelMap from '$lib/components/TravelMap.svelte';
 
 	let { data } = $props();
 	let showMap = $state(false);
+	let scrollY = $state(0);
 
 	let coords = $derived.by(() => {
 		const meta = data.meta as Record<string, unknown>;
@@ -12,7 +13,13 @@
 		const long = parseFloat(String(meta.long ?? meta.longitude));
 		return !Number.isNaN(lat) && !Number.isNaN(long) ? { lat, long } : null;
 	});
+
+	function scrollToTop() {
+		window.scrollTo({ top: 0, behavior: 'smooth' });
+	}
 </script>
+
+<svelte:window bind:scrollY />
 
 <svelte:head>
 	<title>{data.meta.title}</title>
@@ -78,3 +85,28 @@
 		</div>
 	</article>
 </div>
+
+{#if scrollY > 400}
+	<button
+		transition:fade={{ duration: 150 }}
+		onclick={scrollToTop}
+		aria-label="Back to top"
+		title="Back to top"
+		class="fixed bottom-6 right-6 z-20 flex h-9 w-9 items-center justify-center rounded-full bg-white/85 backdrop-blur-sm border border-gray-200/80 shadow-sm text-gray-500 hover:text-gray-900 hover:border-gray-300 transition-colors cursor-pointer"
+	>
+		<svg
+			width="16"
+			height="16"
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="1.75"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<path d="M12 19V5" />
+			<path d="m5 12 7-7 7 7" />
+		</svg>
+	</button>
+{/if}
