@@ -64,7 +64,7 @@
 											href={'/blog/category/' + category}
 											class="rounded-full bg-gray-200/70 hover:bg-gray-200 text-gray-500 hover:text-gray-700 text-xs px-2 py-0.5 transition-colors"
 										>
-											&num;{category}
+											{category}
 										</a>
 									{/each}
 								</div>

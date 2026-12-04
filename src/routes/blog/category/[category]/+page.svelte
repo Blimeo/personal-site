@@ -13,7 +13,7 @@
 <div class="px-2 sm:px-4 py-4">
 	<div class="flex items-baseline justify-between gap-4 pb-3 mb-4 border-b border-gray-200/80">
 		<h1 class="text-xl font-semibold tracking-tight text-gray-900">
-			#{page.params.category}
+			{page.params.category}
 		</h1>
 		<a href="/blog" class="text-sky-500 text-xs hover:underline">(all posts)</a>
 	</div>
