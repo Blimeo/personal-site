@@ -14,9 +14,12 @@ long: 130.5571
 
 _Time of visit: Feb 2023_
 
-After some time in Taipei, I flew to Tokyo with no particular plan but was greeted with a snowstorm and a week-long cold spell, so I flew to the southernmost prefecture on the Japanese mainland: Kagoshima. The name literally translates to something like "island of the fawn," but there were no deer to greet me, just lots of stone and concrete.
+After flying to Tokyo and finding it had nothing to offer me but a snowstorm and a week-long cold spell, I booked a flight to the southernmost prefecture on the Japanese mainland: Kagoshima. The name translates to something like "island of the fawn," but there were no deer to greet me.
 
 <Image src="https://images.blimeo.dev/japan/IMG_1403.jpeg" caption="It's my first time seeing stone colonnades like these outside of Europe."/>
+
+Kagoshima is a moderately large seaside city with a population of about 580,000 people, roughly the size of Baltimore. Half the city was leveled by American fighter jets during WWII so now the city center looks like any other Japanese city center dominated by concrete blocks in various low-saturation shades.
+
 <Image src="https://images.blimeo.dev/japan/IMG_1414.jpeg" />
 <Image src="https://images.blimeo.dev/japan/IMG_1423.jpeg" />
 
@@ -24,7 +27,7 @@ Kagoshima ties much of its identity and city budget to the neighboring volcano i
 
 <Image src="https://images.blimeo.dev/japan/IMG_1516.jpeg" />
 
-To make matters worse, Kagoshima summers are also long, hot, and typhoon-prone. If tough environments create strong men, perhaps that's why Kagoshima birthed Saigo Takamori, samurai leader of the both the troops that replaced the Edo shogunate with the Meiji government, and later, the failed Satsuma Rebellion against the Meiji government. Takamori is something of a local celebrity, coming in at first place in the Meiji Restoration Museum's crowdsourced list of the six most handsome Kagoshima Meiji revolutionaries (restorationaries?)
+Along with Grey Christmases, Kagoshima residents also endure long, hot summers and typhoons. But hard times create strong men, which is why the city birthed Saigo Takamori, samurai leader of the both the troops that replaced the Edo shogunate with the Meiji government, and later, the failed Satsuma Rebellion against the Meiji government. Takamori is something of a local celebrity, coming in at first place in the Meiji Restoration Museum's crowdsourced ranking of the six sexiest homegrown Meiji revolutionaries (restorationaries?)
 
 <Image src="https://images.blimeo.dev/japan/IMG_1425.jpeg"/>
 <Image src="https://images.blimeo.dev/japan/IMG_1428.jpeg" />

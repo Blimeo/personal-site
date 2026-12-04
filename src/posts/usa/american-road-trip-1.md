@@ -25,11 +25,6 @@ After finishing my last college exam, I embarked on a road trip from New Jersey 
 
 </div>
 
-<Image
-  src="https://images.blimeo.dev/IMG_4896_00.jpeg"
-  caption="Rural Pennsylvania is barns, hills and fields."
-/>
-
 <Image src="https://images.blimeo.dev/usa-road-trip/IMG_4910_00.jpeg" 
   caption="Rural Pennsylvania is barns, hills and fields."
 />

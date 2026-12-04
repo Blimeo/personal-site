@@ -3,10 +3,16 @@
 	import 'maplibre-gl/dist/maplibre-gl.css';
 	import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 	import type { Map, Marker } from 'maplibre-gl';
-	import type { Post } from '$lib/types';
+
+	interface MapMarker {
+		title: string;
+		slug?: string;
+		lat?: number;
+		long?: number;
+	}
 
 	interface Props {
-		posts?: Post[];
+		posts?: MapMarker[];
 		zoom?: number;
 		center?: [number, number];
 	}
@@ -65,27 +71,34 @@
 		for (const post of posts) {
 			if (post.lat == null || post.long == null) continue;
 
+			const popupHtml = post.slug
+				? `<div class="popup-content"><strong>${post.title}</strong><br/><span class="click-hint">Click to read post</span></div>`
+				: `<div class="popup-content"><strong>${post.title}</strong></div>`;
+
 			const popup = new mgl.Popup({
-				offset: 36,
+				offset: 12,
 				closeButton: false,
 				closeOnClick: false
 			})
 				.setLngLat([post.long, post.lat])
-				.setHTML(
-					`<div class="popup-content"><strong>${post.title}</strong><br/><span class="click-hint">Click to read post</span></div>`
-				);
+				.setHTML(popupHtml);
 
-			const marker = new mgl.Marker()
+			const el = document.createElement('div');
+			el.className = 'travel-pin';
+			if (!post.slug) el.style.cursor = 'default';
+			const dot = document.createElement('span');
+			dot.className = 'travel-pin-dot';
+			el.appendChild(dot);
+
+			const marker = new mgl.Marker({ element: el })
 				.setLngLat([post.long, post.lat])
 				.addTo(currentMap);
 
-			const el = marker.getElement();
-			el.style.cursor = 'pointer';
 			el.addEventListener('mouseenter', () => popup.addTo(currentMap));
 			el.addEventListener('mouseleave', () => popup.remove());
-			el.addEventListener('click', () => {
-				if (post.slug) window.open('/blog/' + post.slug, '_blank');
-			});
+			if (post.slug) {
+				el.addEventListener('click', () => window.open('/blog/' + post.slug, '_blank'));
+			}
 
 			markers.push(marker);
 		}
@@ -102,6 +115,34 @@
 		border-radius: 8px;
 		overflow: hidden;
 		z-index: 1;
+	}
+
+	:global(.travel-pin) {
+		width: 18px;
+		height: 18px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+	}
+
+	:global(.travel-pin:hover) {
+		z-index: 10;
+	}
+
+	:global(.travel-pin-dot) {
+		width: 10px;
+		height: 10px;
+		border-radius: 9999px;
+		background: #0284c7;
+		border: 2px solid #ffffff;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+		transition: transform 0.15s ease, background-color 0.15s ease;
+	}
+
+	:global(.travel-pin:hover .travel-pin-dot) {
+		transform: scale(1.35);
+		background: #0369a1;
 	}
 
 	:global(.maplibregl-popup-content) {
